@@ -1,9 +1,14 @@
 # BUD SENDER
 
-- Rebranding ID: 6816179bb61e49fca4745dd8
-- User ID: 6615209a20a4accafee5bfea
-- App name: BUD SENDER
-- Product name: Button Sender
+BUD SENDER by Business Universal Digital.
 
-App logo: https://api.digibulkmarketing.com/media/rebranding/bud-sender/logo.png
-![App Logo](https://api.digibulkmarketing.com/media/rebranding/bud-sender/logo.png)
+## Installation
+
+### Windows
+1. Download the latest **`.exe`** installer from the [Releases page](https://github.com/digi-bulk-marketing/bud-sender/releases/latest).
+2. Run the installer and follow the prompts.
+3. Launch **BUD SENDER** from the Start menu.
+
+## Updates
+
+Download the newest installer from the [Releases page](https://github.com/digi-bulk-marketing/bud-sender/releases/latest) and reinstall.
